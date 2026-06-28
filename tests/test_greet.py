@@ -10,3 +10,6 @@ def test_custom_name():
 def test_invalid_type():
     with pytest.raises(TypeError):
         greet(42)  # type: ignore[arg-type]
+
+def test_shout():
+    assert "WORLD" in shout("world")
